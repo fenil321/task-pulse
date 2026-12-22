@@ -2,9 +2,6 @@
 
 Task Pulse is a full-stack project and task management application with workspaces, projects, Kanban boards, team roles, task assignments, priorities, filtering, comments, and JWT-based authentication.
 
-<div align="center">
-  <img src="./frontend/src/assets/hero.png" alt="Task Pulse application preview" width="720">
-</div>
 
 ## Features
 
