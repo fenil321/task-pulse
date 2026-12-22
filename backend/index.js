@@ -25,6 +25,10 @@ app.use("/api/auth", authRoutes);
 app.use("/api/workspaces", workspaceRoutes);
 app.use("/api/workspaces/:workspaceId/projects", projectRoutes);
 app.use("/api/workspaces/:workspaceId", taskRoutes);
+
+app.get("/", (req, res) => {
+  res.send("Health check: Server is running!");
+});
 app.listen(PORT, () => {
   console.log(`Server is running on port: ${PORT}`);
 });
